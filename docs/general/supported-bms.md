@@ -102,6 +102,8 @@ Works also for:
 
 ### &bull; [JKBMS](https://www.jkbms.com) PB Model (also know as JK Inverter BMS)
 
+### &bull; Kepworth BMS
+
 ### &bull; Kilovault
 
 It's used in Kilovault HLX+ batteries. These were popular and imported by AltEStore, but Kilovault is out of business. OEM was [Topband](https://topband.com/)
