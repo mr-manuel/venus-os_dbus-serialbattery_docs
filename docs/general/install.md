@@ -178,6 +178,7 @@ Place a `venus-data.tar.gz` file in the folder `/var/volatile/tmp/` by copying/u
 * ECS BMS &rarr; Check [#254 ECS BMS (comment)](https://github.com/Louisvdw/dbus-serialbattery/issues/254#issuecomment-1275924313)
 * Felicity BMS &rarr; You need to set the `BATTERY_CAPACITY` in the `config.ini`
 * JBD BMS &rarr; Check [JBD BMS](./connect.md#jbd-bms)
+* Kepworth BMS &rarr; Use an isolated USB-RS485 adapter at 9600 baud, 8N1. Give every Kepworth battery a unique RS485 address across all stacks connected to the same Venus OS system, including separate USB adapters. For example, use `BATTERY_ADDRESSES = 0x02, 0x03, 0x04` in `config.ini` with addresses matching your packs.
 * MNB BMS &rarr; Check [MNB BMS setup](https://github.com/Louisvdw/dbus-serialbattery/issues/590)
 
 You can also get an overview of the BMS specific settings by checking the end of the [`config.default.ini`](https://github.com/mr-manuel/venus-os_dbus-serialbattery/blob/master/dbus-serialbattery/config.default.ini).
